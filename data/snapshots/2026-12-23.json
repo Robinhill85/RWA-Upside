@@ -1,0 +1,2176 @@
+{
+  "date": "2026-12-23",
+  "generated_at_utc": "2026-12-23T00:06:49.823Z",
+  "skills_used": [
+    "altcoin_token_profile",
+    "analyze_token_unlock_impact",
+    "altcoin_kol_sentiment"
+  ],
+  "tokens": [
+    {
+      "slug": "ix-swap",
+      "symbol": "IXS",
+      "name": "IXS",
+      "x_handle": "ixsfinance",
+      "themes": [
+        "rwa",
+        "tokenization",
+        "yield"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 3080000,
+        "market_cap_source": "cmc",
+        "fdv_usd": 3080000,
+        "fully_unlocked": true,
+        "unlock_locked_pct": 100,
+        "unlock_light": "red",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": 82.1,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": 0,
+        "red_flags": [
+          "high holder concentration risk"
+        ]
+      },
+      "sentiment": {
+        "score": 0.8
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2135489277765075305",
+            "url": "https://x.com/IxsFinance/status/2135489277765075305",
+            "text": "Post-quantum plans mostly talk about wallets.\n\nFor tokenized RWAs, look at the admin keys too: the ones that mint, pause, upgrade and whitelist. One holder's key puts one balance at risk. The issuer's key puts the whole asset at risk.\n\nGood to see Robinhood publish dates. RWA",
+            "likes": 17,
+            "retweets": 4,
+            "posted_at": "2026-12-22T21:34:53.000Z"
+          },
+          {
+            "id": "2135185594221314392",
+            "url": "https://x.com/IxsFinance/status/2135185594221314392",
+            "text": "Every IXS burned before the move still counts.\n\n9,994,608.54 IXS just went to the dead address on Robinhood Chain: \n\nFrom here, burns follow revenue, and revenue follows TVL.\n\nIXS vault TVL today: $105.43m https://t.co/B3aun0ESqE",
+            "likes": 63,
+            "retweets": 14,
+            "posted_at": "2026-12-22T01:28:10.000Z"
+          },
+          {
+            "id": "2134982215658508493",
+            "url": "https://x.com/IxsFinance/status/2134982215658508493",
+            "text": "IXS migration period ends today, 23:59 UTC.\n\n1 old IXS = 10 new on Robinhood Chain: https://t.co/vzbZKl1u9k\n\nAfter that: case by case via https://t.co/Jzz2KUwnhP. Our focus moves to the new IXS.\n\nMigrate today. Don't wait.\n\nWe'll never DM or email you about migration. Stay safe. https://t.co/B7fPCq6tQH",
+            "likes": 59,
+            "retweets": 12,
+            "posted_at": "2026-12-21T12:00:00.000Z"
+          },
+          {
+            "id": "2134036647545061635",
+            "url": "https://x.com/IxsFinance/status/2134036647545061635",
+            "text": "Robinhood will be a masterclass in distribution for crypto",
+            "likes": 70,
+            "retweets": 8,
+            "posted_at": "2026-12-18T21:22:39.000Z"
+          },
+          {
+            "id": "2133117430566404426",
+            "url": "https://x.com/IxsFinance/status/2133117430566404426",
+            "text": "IXS vault TVL: $105.43M\n\n+$3.5M since the last update from a tokenized commodity (details to follow)\n\nhttps://t.co/q2lfnNr47S https://t.co/12G5oOFsvo",
+            "likes": 100,
+            "retweets": 23,
+            "posted_at": "2026-12-16T08:30:01.000Z"
+          },
+          {
+            "id": "2132795273298493597",
+            "url": "https://x.com/IxsFinance/status/2132795273298493597",
+            "text": "back in August, @coingecko had perps out-trading tokenized stock spot 50 to 1.\n\ntheir November outlook: 27 to 1.\n\nin three months, monthly spot volume went from $7.5B to $22.4B. perps grew from $376.3B to $606.6B.\n\nperps proved price can be synthetic. they called SpaceX's open https://t.co/EqTWA7Qm57",
+            "likes": 51,
+            "retweets": 8,
+            "posted_at": "2026-12-15T11:09:53.000Z"
+          },
+          {
+            "id": "2132662261143474214",
+            "url": "https://x.com/IxsFinance/status/2132662261143474214",
+            "text": "When it looks sudden the train has been moving for a while. The hard part is to recognise when it's still early. https://t.co/Jj8efd9r9A",
+            "likes": 58,
+            "retweets": 9,
+            "posted_at": "2026-12-15T02:21:20.000Z"
+          },
+          {
+            "id": "2132357820511113245",
+            "url": "https://x.com/IxsFinance/status/2132357820511113245",
+            "text": "It's not too surprising. \n\nRobinhood Chain looked to us like the better place for the future of RWA projects. https://t.co/RBSR5EDBcr",
+            "likes": 69,
+            "retweets": 16,
+            "posted_at": "2026-12-14T06:11:36.000Z"
+          },
+          {
+            "id": "2131707887625855070",
+            "url": "https://x.com/IxsFinance/status/2131707887625855070",
+            "text": "tokenized stocks grew 8.3x this year. stock perps traded 27x spot in October.\n\nbut the line that matters most in @coingecko's RWA Outlook 2027: tokens of the same stock from different issuers trade a median 0.04% to 0.13% apart.\n\nsame price. different rights.\n\nonce price https://t.co/D1YjIgUWjp",
+            "likes": 58,
+            "retweets": 13,
+            "posted_at": "2026-12-12T11:09:00.000Z"
+          },
+          {
+            "id": "2131288624843108670",
+            "url": "https://x.com/IxsFinance/status/2131288624843108670",
+            "text": "Best line in this report: tokens of the same stock are \"interchangeable on price, but not on legal terms.\"\n\n83 tokens, 9 issuers, 11 most-traded stocks. Median gap between tokens of the same stock: 0.04% to 0.13%.\n\nFor liquid names, price between issuers is basically solved. What",
+            "likes": 42,
+            "retweets": 14,
+            "posted_at": "2026-12-11T07:23:00.000Z"
+          },
+          {
+            "id": "2131165667017818420",
+            "url": "https://x.com/IxsFinance/status/2131165667017818420",
+            "text": "Fourteen routes into IXS vaults.\n\nThat's the Endgame.\n\nEvery route that opens is a new way for deposits to reach the vaults. https://t.co/5ESj5ynrJD",
+            "likes": 51,
+            "retweets": 9,
+            "posted_at": "2026-12-10T23:14:24.000Z"
+          },
+          {
+            "id": "2131162360589222044",
+            "url": "https://x.com/IxsFinance/status/2131162360589222044",
+            "text": "RT @IxsFinance: How IXS works.\n\n&gt; ASSETS: bonds, private credit, pre-IPO live. Money markets and Treasuries ready.\n\n&gt; RAILS: onchain vaults…",
+            "likes": 101,
+            "retweets": 17,
+            "posted_at": "2026-12-10T23:01:16.000Z"
+          },
+          {
+            "id": "2135337709480939523",
+            "url": "https://x.com/IxsFinance/status/2135337709480939523",
+            "text": "tokenization: infinite amount of opportunity https://t.co/lPhy2yldsc",
+            "likes": 32,
+            "retweets": 6,
+            "posted_at": "2026-12-22T11:32:37.000Z"
+          },
+          {
+            "id": "2135337711745527930",
+            "url": "https://x.com/IxsFinance/status/2135337711745527930",
+            "text": "full episode:\nhttps://t.co/ULltgKSVHg",
+            "likes": 5,
+            "retweets": 1,
+            "posted_at": "2026-12-22T11:32:37.000Z"
+          },
+          {
+            "id": "2134906723634684093",
+            "url": "https://x.com/IxsFinance/status/2134906723634684093",
+            "text": "Why stablecoins are linked to RWA https://t.co/dwh3Vt6tjh",
+            "likes": 37,
+            "retweets": 3,
+            "posted_at": "2026-12-21T07:00:02.000Z"
+          },
+          {
+            "id": "2134906723957612589",
+            "url": "https://x.com/IxsFinance/status/2134906723957612589",
+            "text": "full episode:\nhttps://t.co/ULltgKSVHg",
+            "likes": 2,
+            "retweets": 0,
+            "posted_at": "2026-12-21T07:00:02.000Z"
+          },
+          {
+            "id": "2133872040533004451",
+            "url": "https://x.com/IxsFinance/status/2133872040533004451",
+            "text": "Embrace AI or sit in the corner and wait for it to kill us. \n\nJulian Kwan on why IXS went all in two years ago.\n\n🎥 @CoinRabbitLoans https://t.co/mERLO8O6mS",
+            "likes": 50,
+            "retweets": 8,
+            "posted_at": "2026-12-18T10:28:34.000Z"
+          },
+          {
+            "id": "2133872043498356825",
+            "url": "https://x.com/IxsFinance/status/2133872043498356825",
+            "text": "full episode: https://t.co/WqYRnKk451",
+            "likes": 6,
+            "retweets": 3,
+            "posted_at": "2026-12-18T10:28:35.000Z"
+          },
+          {
+            "id": "2133676250627715224",
+            "url": "https://x.com/IxsFinance/status/2133676250627715224",
+            "text": "New CoinMarketCap page for $IXS on Robinhood Chain: requested.\n\nTicket #1486481\nContract: 0xDcD7FaCE6A1d0bDD0665Ea1B0842fc9CE797862b\n\nAlready live on CoinGecko. CMC next.\n\nMigration period nearing 21 Dec, 23:59 UTC. 1 old $IXS = 10 new.\nNot migrated yet? https://t.co/vzbZKl1u9k https://t.co/rrPX2IYv7a",
+            "likes": 58,
+            "retweets": 10,
+            "posted_at": "2026-12-17T21:30:34.000Z"
+          },
+          {
+            "id": "2133680359149629646",
+            "url": "https://x.com/IxsFinance/status/2133680359149629646",
+            "text": "Registering 1 team account on the @ixs.finance domain to manage the official IXS page on CoinMarketCap's self-reporting dashboard.",
+            "likes": 4,
+            "retweets": 1,
+            "posted_at": "2026-12-17T21:46:54.000Z"
+          }
+        ],
+        "hero_tweet_id": "2135489277765075305"
+      },
+      "grok_brief": {
+        "one_line": "IXS migrating to Robinhood Chain with RWA/tokenization focus; burns and vault TVL growth highlighted in community posts.",
+        "key_events": [
+          "Migration period ends 23:59 UTC today (1 old=10 new)",
+          "9.99M IXS burned to dead address",
+          "IXS vault TVL $105.43M (+$3.5M)",
+          "Robinhood Chain chosen for future RWA projects"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.75,
+        "theme_fit_score": 0.95,
+        "sentiment_score": 0.8,
+        "market_cap_usd": 3080000,
+        "fdv_usd": 3080000,
+        "fully_unlocked": true,
+        "top10_holder_pct": 82.1,
+        "project_status": "active",
+        "red_flags": [
+          "high holder concentration risk"
+        ]
+      },
+      "upside_score": 66.5,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 22.5,
+        "themeFit": 26.6,
+        "unlock": 4.4,
+        "social": 8,
+        "holders": 1.1,
+        "marketCap": 3.9
+      },
+      "rank_today": 5
+    },
+    {
+      "slug": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "x_handle": "ClearpoolFin",
+      "themes": [
+        "rwa",
+        "yield",
+        "stablecoin"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 14627292,
+        "market_cap_source": "coingecko-fdv",
+        "fdv_usd": 14700000,
+        "fully_unlocked": true,
+        "unlock_locked_pct": 100,
+        "unlock_light": "red",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": 80.25,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": 1,
+        "red_flags": []
+      },
+      "sentiment": {
+        "score": 0.85
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2135305969148244155",
+            "url": "https://x.com/ClearpoolFin/status/2135305969148244155",
+            "text": "New Fintech Vault is live on Clearpool! Launched by @YoruFact and managed by @cicadacredit.\n\nCreative businesses wait 30, 60, 90 days to get paid for work they've already done. Yoru advances that cash, with zero principal losses to date.\n\nSupply USDC, 15% target yield, funding https://t.co/BT1kS2Ea7o",
+            "likes": 86,
+            "retweets": 7,
+            "posted_at": "2026-12-22T09:26:29.000Z"
+          },
+          {
+            "id": "2135016121313214956",
+            "url": "https://x.com/ClearpoolFin/status/2135016121313214956",
+            "text": "20M+ $CLEAR staked in the first week 🙏🏻\n\nNext milestone: 25M. Staking rewards are increasing to keep APR at ~5% as more CLEAR is staked.\n\nStake now: https://t.co/Wvi90qd7fM https://t.co/yR8dm87GYe",
+            "likes": 99,
+            "retweets": 7,
+            "posted_at": "2026-12-21T14:14:44.000Z"
+          },
+          {
+            "id": "2133031306321912226",
+            "url": "https://x.com/ClearpoolFin/status/2133031306321912226",
+            "text": "CLEAR staking is live.\n\nStake CLEAR, receive stCLEAR, and earn CLEAR rewards, targeting ~5% APR.\n\nHere's how it works 👇\n\nStake now: https://t.co/Wvi90qd7fM\n\n$CLEAR https://t.co/ZL9WgSjnqp",
+            "likes": 94,
+            "retweets": 8,
+            "posted_at": "2026-12-16T02:47:47.000Z"
+          },
+          {
+            "id": "2132673510095102299",
+            "url": "https://x.com/ClearpoolFin/status/2132673510095102299",
+            "text": "Bithumb will support the CPOOL → CLEAR token swap.\n\nCPOOL held on @BithumbOfficial will be swapped to CLEAR 1:1. CPOOL deposits and withdrawals pause 15 Dec, 09:00 UTC. Bithumb will announce when CLEAR trading opens.\n\nDetailed announcement here 👉🏻\nhttps://t.co/JRQHPeZQrt\n\n$CLEAR https://t.co/tgOdcMvK6s",
+            "likes": 87,
+            "retweets": 6,
+            "posted_at": "2026-12-15T03:06:02.000Z"
+          },
+          {
+            "id": "2130557436058862045",
+            "url": "https://x.com/ClearpoolFin/status/2130557436058862045",
+            "text": "$CLEAR is now live on @Official_Upbit 🚀\n\nCLEAR/KRW, CLEAR/BTC and CLEAR/USDT trading is open. https://t.co/qY2hyh2E6N",
+            "likes": 136,
+            "retweets": 11,
+            "posted_at": "2026-12-09T06:57:31.000Z"
+          },
+          {
+            "id": "2130143330692735364",
+            "url": "https://x.com/ClearpoolFin/status/2130143330692735364",
+            "text": "CLEAR staking is coming soon.\n\nStake CLEAR, receive stCLEAR, earn rewards and help shape Clearpool governance.\n\nMore details soon.\n\n$CLEAR https://t.co/RPXJLTuxJl",
+            "likes": 190,
+            "retweets": 18,
+            "posted_at": "2026-12-08T03:32:00.000Z"
+          },
+          {
+            "id": "2128348816671912232",
+            "url": "https://x.com/ClearpoolFin/status/2128348816671912232",
+            "text": "Upbit will support the CPOOL → CLEAR token swap.\n\nCPOOL held on @Official_Upbit will be swapped to CLEAR 1:1. CPOOL trading closes 9 Dec, 05:00 UTC. Upbit will announce when CLEAR trading opens.\n\nDetailed announcement here 👉🏻\nhttps://t.co/xmTjdC8AO1\n\n$CLEAR https://t.co/qFFTU1YFx3",
+            "likes": 104,
+            "retweets": 9,
+            "posted_at": "2026-12-03T04:41:15.000Z"
+          },
+          {
+            "id": "2127941458342928570",
+            "url": "https://x.com/ClearpoolFin/status/2127941458342928570",
+            "text": "We support the decision to get this right before going live. Security comes first.\n\nWe continue to work closely with Ripple and the XRPL ecosystem, building and testing so we're ready when vaults and lending go live after the fixes are independently verified.\n\n$CLEAR",
+            "likes": 224,
+            "retweets": 27,
+            "posted_at": "2026-12-02T01:42:33.000Z"
+          },
+          {
+            "id": "2127762390033084684",
+            "url": "https://x.com/ClearpoolFin/status/2127762390033084684",
+            "text": "$CLEAR  is now live on @bitvavocom 🚀\n\nCLEAR/EUR spot trading is open. https://t.co/2ZNp6rOpsK",
+            "likes": 121,
+            "retweets": 10,
+            "posted_at": "2026-12-01T13:51:00.000Z"
+          },
+          {
+            "id": "2127586263050149915",
+            "url": "https://x.com/ClearpoolFin/status/2127586263050149915",
+            "text": "Credit without collateral. Idle capital put to work.\n\nThat's what native lending brings to the XRP Ledger, and we're proud to be among the first building on it 🔥\n\n$CLEAR $XRP",
+            "likes": 355,
+            "retweets": 58,
+            "posted_at": "2026-12-01T02:11:08.000Z"
+          },
+          {
+            "id": "2126516960636899588",
+            "url": "https://x.com/ClearpoolFin/status/2126516960636899588",
+            "text": "Native lending is coming to the XRP Ledger 🔥\n\nXLS-65 goes live Dec 9. XLS-66 on Dec 11.\n\nOver $800M in stablecoins on XRPL, only ~$30M in DeFi. That's about to change, and we're building the credit markets to put that capital to work.\n\nRead more @CoinDesk 👉🏻",
+            "likes": 356,
+            "retweets": 63,
+            "posted_at": "2026-11-28T03:22:06.000Z"
+          },
+          {
+            "id": "2126143490983956974",
+            "url": "https://x.com/ClearpoolFin/status/2126143490983956974",
+            "text": "$CLEAR is now live on @Gate_io 🚀\n\nCLEAR/USDT spot trading is open. https://t.co/nmDmX2Or4y",
+            "likes": 105,
+            "retweets": 9,
+            "posted_at": "2026-11-27T02:38:04.000Z"
+          },
+          {
+            "id": "2125803813873627297",
+            "url": "https://x.com/ClearpoolFin/status/2125803813873627297",
+            "text": "XLS-65 activates on the XRP Ledger on December 9  ✅\n\nThat puts native vaults into the ledger itself, the first of the two pieces institutional lending on XRPL needs. The second, XLS-66, is still in voting.\n\nWe've already run the full lending flow on Devnet. Lending on the XRP https://t.co/41N6IiOJV1",
+            "likes": 460,
+            "retweets": 81,
+            "posted_at": "2026-11-26T04:08:19.000Z"
+          },
+          {
+            "id": "2125762083304427678",
+            "url": "https://x.com/ClearpoolFin/status/2125762083304427678",
+            "text": "If you missed us at @RippleSwell, our panel is now up! @JKronbichler with @cicadacredit, @arf_one and @vs1_finance  on bringing institutional credit on the XRP Ledger.\n\nWatch here 👉🏻\nhttps://t.co/EvcCXHQzGe\n\n$CLEAR $XRP",
+            "likes": 89,
+            "retweets": 8,
+            "posted_at": "2026-11-26T01:22:30.000Z"
+          },
+          {
+            "id": "2125508322153640010",
+            "url": "https://x.com/ClearpoolFin/status/2125508322153640010",
+            "text": "Every session from Swell is now up, including the breakouts. Worth going through if you missed New York!\n\nethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 ripple:native",
+            "likes": 106,
+            "retweets": 14,
+            "posted_at": "2026-11-25T08:34:08.000Z"
+          },
+          {
+            "id": "2125125277672218909",
+            "url": "https://x.com/ClearpoolFin/status/2125125277672218909",
+            "text": "Not long now 👀\nNative lending on the XRP Ledger is coming!\n\nethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 solana:AeXrLftu8chuY4ctc6oDeG4dUx6Yr4aqeakUMFNvACdg ripple:native",
+            "likes": 273,
+            "retweets": 34,
+            "posted_at": "2026-11-24T07:12:03.000Z"
+          },
+          {
+            "id": "2124822404254118047",
+            "url": "https://x.com/ClearpoolFin/status/2124822404254118047",
+            "text": "ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 is now live on @kucoincom 🚀\n\nCLEAR/USDT spot trading is open.\n\n$CPOOL =&gt; ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 https://t.co/5d8oIJFMrg",
+            "likes": 138,
+            "retweets": 11,
+            "posted_at": "2026-11-23T11:08:33.000Z"
+          },
+          {
+            "id": "2123788933020684556",
+            "url": "https://x.com/ClearpoolFin/status/2123788933020684556",
+            "text": "ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 is now live on Binance Alpha 2.0 🚀\n\nCLEAR deposits and withdrawals are open on @BinanceWallet.",
+            "likes": 95,
+            "retweets": 11,
+            "posted_at": "2026-11-20T14:41:54.000Z"
+          },
+          {
+            "id": "2123787272118263812",
+            "url": "https://x.com/ClearpoolFin/status/2123787272118263812",
+            "text": "ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 is now live on @bitget 🚀\n\nCLEAR/USDT spot trading is open.\n\n$CPOOL =&gt; ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 https://t.co/cwVmii94dz",
+            "likes": 76,
+            "retweets": 5,
+            "posted_at": "2026-11-20T14:35:18.000Z"
+          },
+          {
+            "id": "2123787131718193345",
+            "url": "https://x.com/ClearpoolFin/status/2123787131718193345",
+            "text": "ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 is now live on @Bybit_Official 🚀\n\nCLEAR/USDT spot trading is open.\n\nethereum:0x66761fa41377003622aee3c7675fc7b5c1c2fac5 =&gt; ethereum:0x5200f539478f58d9aea962095ba3b16b5e550e00 https://t.co/e7bbE5LOmH",
+            "likes": 82,
+            "retweets": 7,
+            "posted_at": "2026-11-20T14:34:44.000Z"
+          }
+        ],
+        "hero_tweet_id": "2135305969148244155"
+      },
+      "grok_brief": {
+        "one_line": "Clearpool launches fintech vault (15% yield), CLEAR staking live with 20M+ staked, major exchange listings, XRPL native lending advancing.",
+        "key_events": [
+          "New Fintech Vault live on Clearpool, 15% target USDC yield",
+          "20M+ CLEAR staked week 1, staking rewards adjusted for ~5% APR",
+          "CLEAR live on Upbit, Bithumb, Gate.io, KuCoin, Bybit, Bitget",
+          "CPOOL to CLEAR 1:1 swaps on Upbit/Bithumb",
+          "XLS-65 vaults live Dec 9 on XRPL, XLS-66 lending Dec 11",
+          "Native lending coming to XRPL with $800M stablecoins"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.85,
+        "theme_fit_score": 0.9,
+        "sentiment_score": 0.85,
+        "market_cap_usd": null,
+        "fdv_usd": 14700000,
+        "fully_unlocked": null,
+        "top10_holder_pct": 80.25,
+        "project_status": "active",
+        "red_flags": []
+      },
+      "upside_score": 68.2,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 25.5,
+        "themeFit": 25.2,
+        "unlock": 4.4,
+        "social": 8.5,
+        "holders": 1.2,
+        "marketCap": 3.4
+      },
+      "rank_today": 4
+    },
+    {
+      "slug": "polytrade",
+      "symbol": "TRADE",
+      "name": "Polytrade",
+      "x_handle": "Polytrade_fin",
+      "themes": [
+        "rwa",
+        "tokenization"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 202919.31,
+        "market_cap_source": "cmc",
+        "fdv_usd": 491462.42,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 0,
+        "unlock_light": "green",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": 88.03,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": null,
+        "red_flags": [
+          "high holder concentration 88.03%",
+          "extremely low TVL $7.88",
+          "missing 24h fees/revenue data",
+          "thin public coverage"
+        ]
+      },
+      "sentiment": {
+        "score": null
+      },
+      "social": {
+        "tweets": [],
+        "hero_tweet_id": null
+      },
+      "grok_brief": {
+        "one_line": "Polytrade (TRADE) at $0.004915 MC $202919 with 63.69% vol ratio, sharp declines, 88% top-10 concentration and $7.88 TVL",
+        "key_events": [
+          "Price -74.11% 30d, -87.4% 90d",
+          "24h vol $129242",
+          "3979 holders, top10 88.03%",
+          "TVL $7.88, no 24h fees/revenue data"
+        ],
+        "post_count_24h": 0,
+        "bullish_score": null,
+        "theme_fit_score": 0.9,
+        "sentiment_score": null,
+        "market_cap_usd": 202919.31,
+        "fdv_usd": 491462.42,
+        "fully_unlocked": false,
+        "top10_holder_pct": 88.03,
+        "project_status": "active",
+        "red_flags": [
+          "high holder concentration 88.03%",
+          "extremely low TVL $7.88",
+          "missing 24h fees/revenue data",
+          "thin public coverage"
+        ],
+        "no_social_data": true
+      },
+      "upside_score": 71.9,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 15,
+        "themeFit": 25.2,
+        "unlock": 22,
+        "social": 5,
+        "holders": 0.7,
+        "marketCap": 4
+      },
+      "rank_today": 3
+    },
+    {
+      "slug": "credefi",
+      "symbol": "CREDI",
+      "name": "Credefi",
+      "x_handle": "credefi_finance",
+      "themes": [
+        "rwa",
+        "yield"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 221215,
+        "market_cap_source": "cmc",
+        "fdv_usd": 295515,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 5.9,
+        "unlock_light": "yellow",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": 56.8,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": false,
+        "status": "active",
+        "collapsed": false,
+        "stale": true,
+        "days_since_last_tweet": 552,
+        "red_flags": []
+      },
+      "sentiment": {
+        "score": 0.9
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "1935409190840783114",
+            "url": "https://x.com/credefi_finance/status/1935409190840783114",
+            "text": "We’re proud to have been part of Batch 1 of the XDC Enterprise RWA Accelerator, powered by @PlugandPlayTC !\n\nHuge thanks to Plug and Play, @XDCFoundation , and our fellow cohort companies for an inspiring journey - this is just the beginning! 🌐\n\nhttps://t.co/AmTPnPkuoc",
+            "likes": 136,
+            "retweets": 22,
+            "posted_at": "2025-06-18T18:48:03.000Z"
+          },
+          {
+            "id": "1924447689556590604",
+            "url": "https://x.com/credefi_finance/status/1924447689556590604",
+            "text": "Update Alert 🔥",
+            "likes": 58,
+            "retweets": 7,
+            "posted_at": "2025-05-19T12:50:58.000Z"
+          },
+          {
+            "id": "1908599104684294643",
+            "url": "https://x.com/credefi_finance/status/1908599104684294643",
+            "text": "No matter the market conditions, staying well-informed is the key to long-term success.\n\nWeekend thoughts 🔥 Enjoy 👇\n\nhttps://t.co/duNx8Q27uf",
+            "likes": 66,
+            "retweets": 4,
+            "posted_at": "2025-04-05T19:14:21.000Z"
+          },
+          {
+            "id": "1905655234732458199",
+            "url": "https://x.com/credefi_finance/status/1905655234732458199",
+            "text": "👇🏻👇🏻👇🏻",
+            "likes": 43,
+            "retweets": 2,
+            "posted_at": "2025-03-28T16:16:27.000Z"
+          },
+          {
+            "id": "1905264291986497552",
+            "url": "https://x.com/credefi_finance/status/1905264291986497552",
+            "text": "Good Day Credefians!\n\nOur NFT Bonds are LIVE on @Polytrade_fin !\n\nCheck the post below 👇👇👇",
+            "likes": 61,
+            "retweets": 5,
+            "posted_at": "2025-03-27T14:22:59.000Z"
+          },
+          {
+            "id": "1901606390306591002",
+            "url": "https://x.com/credefi_finance/status/1901606390306591002",
+            "text": "Hey @CoinMarketCap please have a look at our request: 1087757. \nDexScan link: https://t.co/Dx0L3rLCjS\n\nThanks!",
+            "likes": 50,
+            "retweets": 3,
+            "posted_at": "2025-03-17T12:07:48.000Z"
+          },
+          {
+            "id": "1900573647766511770",
+            "url": "https://x.com/credefi_finance/status/1900573647766511770",
+            "text": "Thanks for this piece @TheBirbNest and @crypto_birb !\n\nIt cannot be said any better!\n\nThe future of finance is here and we've already laid the foundations!\n\n#RWA #NFTBonds #Bonds #DeFi #CeDeFi #Finance",
+            "likes": 79,
+            "retweets": 11,
+            "posted_at": "2025-03-14T15:44:03.000Z"
+          },
+          {
+            "id": "1899525529205674322",
+            "url": "https://x.com/credefi_finance/status/1899525529205674322",
+            "text": "🚀 Credefians, $RLUSD is officially LIVE on our platform and you can start lending straight away! This is a huge leap forward—bringing faster, smarter, and more flexible financial operations to the ecosystem. The future of finance is happening right now!\n@RippleXDev @Ripple #XRPL https://t.co/i255swxCSO",
+            "likes": 115,
+            "retweets": 24,
+            "posted_at": "2025-03-11T18:19:12.000Z"
+          },
+          {
+            "id": "1899144876811223511",
+            "url": "https://x.com/credefi_finance/status/1899144876811223511",
+            "text": "At Credefi, we don’t rely on luck—our staking model is backed by real businesses generating stable, sustainable returns. Earn passive income in stablecoins while the market fluctuates. No speculation, just results.\n\nRead the full story 🔥: https://t.co/SX9uF0klRf https://t.co/xJTzXgWJCo",
+            "likes": 56,
+            "retweets": 8,
+            "posted_at": "2025-03-10T17:06:37.000Z"
+          },
+          {
+            "id": "1898805133636514305",
+            "url": "https://x.com/credefi_finance/status/1898805133636514305",
+            "text": "Tokenized Real-World Assets bridge TradFi &amp; DeFi, making lending more stable &amp; accessible.\n\n🔹Lower volatility with loans backed by real assets\n🔹More predictable returns for investors\n🔹Easier SME financing onchain\n\nThanks for this piece @CoinTribuneFR \nhttps://t.co/pT15aO2YeB",
+            "likes": 82,
+            "retweets": 16,
+            "posted_at": "2025-03-09T18:36:36.000Z"
+          },
+          {
+            "id": "1898442260489900379",
+            "url": "https://x.com/credefi_finance/status/1898442260489900379",
+            "text": "🚀March revenue-sharing distribution is coming!\n\n🤔Qualifying for January’s Share:\n\n✅New Stakers: You have until March 10 to stake your $xCREDI and be part of the February revenue share. Don’t wait—secure your spot now!\n\n✅Existing Stakers: Keep your stake active—you're in! https://t.co/tXBdVQK7HT",
+            "likes": 71,
+            "retweets": 4,
+            "posted_at": "2025-03-08T18:34:40.000Z"
+          },
+          {
+            "id": "1897349913157292540",
+            "url": "https://x.com/credefi_finance/status/1897349913157292540",
+            "text": "Now holders of 50,000+ xCREDI are also eligible to join our Exclusive Whales Club🐳\n\nHow to join?\n1. Eligibility: Hold 500,000+ $CREDI or 50,000+ $xCREDI to qualify\n2. Contact us in Telegram\n\nWhat is Whales Club?\nAn exclusive circle for our top-tier holders who shape our future🚀 https://t.co/Q0vJh0HS0q",
+            "likes": 76,
+            "retweets": 13,
+            "posted_at": "2025-03-05T18:14:05.000Z"
+          },
+          {
+            "id": "1896581245192315370",
+            "url": "https://x.com/credefi_finance/status/1896581245192315370",
+            "text": "🚨 24H Reminder: CREDI Whale Club Call Tomorrow! 🚨\n\n🐋 Whales, it’s almost time! Our exclusive Whale Club call is happening tomorrow at 17:00 UTC.\n\nWant in? There’s still time! ⏳\n\n💎 Hold 500K+ $CREDI to qualify.\n🔑 Join: Tag @amy7133 or @Carl359 &amp; send them your wallet via DM.",
+            "likes": 58,
+            "retweets": 7,
+            "posted_at": "2025-03-03T15:19:40.000Z"
+          },
+          {
+            "id": "1896259216383586435",
+            "url": "https://x.com/credefi_finance/status/1896259216383586435",
+            "text": "🚀 Credefi Whale Club – Assemble! 🐋\n\nJoin us this Tuesday at 17:00 UTC for exclusive updates, alpha leaks &amp; insider insights. Your feedback shapes Credefi’s future!\n\nNot in yet? Hold 500K $CREDI to secure your spot. Big moves happen here! #Credefi #WhaleClub https://t.co/WM4RvyI3CR",
+            "likes": 83,
+            "retweets": 15,
+            "posted_at": "2025-03-02T18:00:02.000Z"
+          },
+          {
+            "id": "1894812007741698463",
+            "url": "https://x.com/credefi_finance/status/1894812007741698463",
+            "text": "Credefi 3.0 is almost here! 🚀\n\nImagine a world where you control your assets, tokenize them as collateral, and unlock liquidity—on your terms. No banks, no limits.\n\nDiscover how $CREDI &amp; $xCREDI power this new era of finance. Read the full story: 👇👇👇\n\nhttps://t.co/EBP0lM13h4 https://t.co/anxljfE0LZ",
+            "likes": 109,
+            "retweets": 23,
+            "posted_at": "2025-02-26T18:09:21.000Z"
+          },
+          {
+            "id": "1891904287388606526",
+            "url": "https://x.com/credefi_finance/status/1891904287388606526",
+            "text": "🚀 Rev Share is LIVE! 🚀\n\nRewards are ready—claim yours now! 💰\n\n✅ Over $60K distributed so far\n✅ Stake by the 10th each month to join next cycles\n✅ How to claim in the article below:\n\nhttps://t.co/n2xcUvRvW1\n\nThe rewards don’t stop—get yours now! 🔥 https://t.co/8xzcshLznX",
+            "likes": 64,
+            "retweets": 13,
+            "posted_at": "2025-02-18T17:35:06.000Z"
+          },
+          {
+            "id": "1889735774662242318",
+            "url": "https://x.com/credefi_finance/status/1889735774662242318",
+            "text": "📢 Vote for Your Favorite Collateral on Credefi! 🚀\nWhich digital assets should be on Credefi V3? Tag us &amp; your token using:\n\n🗳 I want [$TOKEN] as collateral on @Credefi_Finance!\n🔥 Tag, retweet &amp; engage to boost its chances! 💰 #RWA #CryptoLending https://t.co/B4s1fl3L7S",
+            "likes": 68,
+            "retweets": 10,
+            "posted_at": "2025-02-12T17:58:12.000Z"
+          },
+          {
+            "id": "1887560812979511301",
+            "url": "https://x.com/credefi_finance/status/1887560812979511301",
+            "text": "🚀 Missed yesterday’s Roundtable? No worries—you can still catch the conversation! 🎙️🔥\n\nWe heard some incredible insights from one of our current partners and even got a glimpse into the future with potential new ones.🌟\n\n@crypto_birb @TheBirbNest 🤝💪",
+            "likes": 50,
+            "retweets": 6,
+            "posted_at": "2025-02-06T17:55:41.000Z"
+          },
+          {
+            "id": "1887132796650389979",
+            "url": "https://x.com/credefi_finance/status/1887132796650389979",
+            "text": "Join top industry leaders as they break down the RWA boom, tokenized real estate, credit markets, and the trillion-dollar opportunities ahead.\n\n📅 Today at 15:15 UTC\n📍 Watch live: https://t.co/GpJU6fEGg8",
+            "likes": 41,
+            "retweets": 9,
+            "posted_at": "2025-02-05T13:34:54.000Z"
+          },
+          {
+            "id": "1886821841060176113",
+            "url": "https://x.com/credefi_finance/status/1886821841060176113",
+            "text": "RT @TheBirbNest: Real World Assets are the future of crypto.\n\nTokenization is transforming #DeFi, credit markets, and traditional finance.…",
+            "likes": 93,
+            "retweets": 31,
+            "posted_at": "2025-02-04T16:59:17.000Z"
+          }
+        ],
+        "hero_tweet_id": "1935409190840783114"
+      },
+      "grok_brief": {
+        "one_line": "Credefi pushes RWA/yield with NFT bonds live, RLUSD lending, rev share >$60k, Whale Club, and Credefi 3.0 preview",
+        "key_events": [
+          "NFT Bonds live on Polytrade",
+          "$RLUSD officially live for lending",
+          "Rev share live, >$60k distributed",
+          "XDC Enterprise RWA Accelerator Batch 1 participant",
+          "Credefi 3.0 and tokenized collateral voting announced"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.85,
+        "theme_fit_score": 0.95,
+        "sentiment_score": 0.9,
+        "market_cap_usd": 221215,
+        "fdv_usd": 295515,
+        "fully_unlocked": false,
+        "top10_holder_pct": 56.8,
+        "project_status": "active",
+        "red_flags": []
+      },
+      "upside_score": 12,
+      "eligible": true,
+      "active": false,
+      "score_breakdown": {
+        "newsworthy": 25.5,
+        "themeFit": 26.6,
+        "unlock": 13.2,
+        "social": 9,
+        "holders": 2.6,
+        "marketCap": 4
+      },
+      "rank_today": 8
+    },
+    {
+      "slug": "truflation",
+      "symbol": "TRUF",
+      "name": "Truflation",
+      "x_handle": "truflation",
+      "themes": [
+        "rwa",
+        "ai",
+        "data"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 1113716,
+        "market_cap_source": "coingecko",
+        "fdv_usd": null,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 41.4,
+        "unlock_light": "red",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": null,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": 0,
+        "red_flags": []
+      },
+      "sentiment": {
+        "score": 0.85
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2135495609473736882",
+            "url": "https://x.com/truflation/status/2135495609473736882",
+            "text": "Truflation’s November data suggest that headline inflationary momentum is easing, supported primarily by falling energy prices and moderating non-durable goods inflation.\n\nUPSIDE INFLATION RISKS 👇\n\n View our PCE Report: https://t.co/nmJFcadNMr https://t.co/ocpZ6jMqaw",
+            "likes": 42,
+            "retweets": 6,
+            "posted_at": "2026-12-22T22:00:03.000Z"
+          },
+          {
+            "id": "2135366979804352597",
+            "url": "https://x.com/truflation/status/2135366979804352597",
+            "text": "🔮 Our U.S. PCE forecast and report is now live, 24 hours ahead of the official release.  \n\n99.3% historical forecast accuracy \nThe hidden signals driving PCE\n📈📉 The movers and shakers \n🇺🇸 Federal Reserve implications &amp; forward outlook\n\nStay ahead: https://t.co/nmJFcadNMr https://t.co/DZcsLLPLiP",
+            "likes": 66,
+            "retweets": 5,
+            "posted_at": "2026-12-22T13:28:55.000Z"
+          },
+          {
+            "id": "2135336839154176294",
+            "url": "https://x.com/truflation/status/2135336839154176294",
+            "text": "Our U.S. PCE report &amp; forecast goes live in 2H. \n\nNovember represents a significant moderation in monthly headline inflation, driven primarily by falling energy prices. However, the acceleration in annual core inflation and persistent upstream cost pressures suggest that",
+            "likes": 78,
+            "retweets": 8,
+            "posted_at": "2026-12-22T11:29:09.000Z"
+          },
+          {
+            "id": "2135279693725069792",
+            "url": "https://x.com/truflation/status/2135279693725069792",
+            "text": "RT @DrJStrategy: Fed is catching up . Finally ! \n\n21 Truflation indexes now on FRED — daily real-time inflation data from 28M+ prices.\n\nTru…",
+            "likes": 835,
+            "retweets": 110,
+            "posted_at": "2026-12-22T07:42:05.000Z"
+          },
+          {
+            "id": "2135172523092300098",
+            "url": "https://x.com/truflation/status/2135172523092300098",
+            "text": "RT @profplum99: Phenomenal addition",
+            "likes": 109,
+            "retweets": 12,
+            "posted_at": "2026-12-22T00:36:13.000Z"
+          },
+          {
+            "id": "2135136859663593814",
+            "url": "https://x.com/truflation/status/2135136859663593814",
+            "text": "🔮Truflation PCE BEA Forecasts\n\n✅  October\n✅  September\n❌  August (BEA’s annual methodology update)\n✅  July\n✅  June\n\nTruflation’s headline PCE inflation is 2.84% YoY as of December 21, 2026, versus BEA’s 3.8% YoY for Oct.\n\nOur report goes live tomorrow. 24H before the BEA.",
+            "likes": 39,
+            "retweets": 6,
+            "posted_at": "2026-12-21T22:14:30.000Z"
+          },
+          {
+            "id": "2134981748597391795",
+            "url": "https://x.com/truflation/status/2134981748597391795",
+            "text": "🗓️ Another busy week in the economic calendar. \n \nWhat's on your mind?   \n\n⏰ Our U.S. PCE forecast and report goes live tomorrow,\n 24H before the BEA. https://t.co/7iZMfUtlYF",
+            "likes": 17,
+            "retweets": 2,
+            "posted_at": "2026-12-21T11:58:09.000Z"
+          },
+          {
+            "id": "2135374807290266023",
+            "url": "https://x.com/truflation/status/2135374807290266023",
+            "text": "1/ Firms don't price off the CPI.\n\nThe New York Fed asked them how they set prices. They start from their own costs, their margin, and what the customer will bear.",
+            "likes": 15,
+            "retweets": 1,
+            "posted_at": "2026-12-22T14:00:02.000Z"
+          },
+          {
+            "id": "2135374808519229447",
+            "url": "https://x.com/truflation/status/2135374808519229447",
+            "text": "5/ The inflation calculator breaks spending into categories. \nThe salary calculator shows the wage side. \nThe savings calculator shows what idle cash loses if it doesn't keep up.\n\nTruman can sit on top of that.\nhttps://t.co/fjvj5UCTXC",
+            "likes": 1,
+            "retweets": 1,
+            "posted_at": "2026-12-22T14:00:02.000Z"
+          },
+          {
+            "id": "2135374808854761789",
+            "url": "https://x.com/truflation/status/2135374808854761789",
+            "text": "6/ Treasury is the next step.\n\nManage cash yield against the firm's actual spending inflation, not against a headline number.\n\nConnect your cards and bank. Then ask Truman. https://t.co/I6TmAotxZF https://t.co/X1tobwtNeg",
+            "likes": 2,
+            "retweets": 0,
+            "posted_at": "2026-12-22T14:00:02.000Z"
+          },
+          {
+            "id": "2135000746760208407",
+            "url": "https://x.com/truflation/status/2135000746760208407",
+            "text": "Truflation Joins FRED ®: 21 Truflation Indexes Join Federal Reserve Economic Data.\n\nTruflation indexes tracking 28m+ items in the US, UK, and Argentina join FRED ® to provide critical real-time data on the global economy. https://t.co/0JRyrMVVkp",
+            "likes": 275,
+            "retweets": 44,
+            "posted_at": "2026-12-21T13:13:39.000Z"
+          },
+          {
+            "id": "2135000750849741244",
+            "url": "https://x.com/truflation/status/2135000750849741244",
+            "text": "FRED ® now hosts 21 distinct Truflation data sets.\n\nView them at https://t.co/lyIYCupUME or on the FRED ® website.\n\nTruflation: U.S. CPI Inflation Index\nTruflation: U.S. CPI Aggregate Inflation Index\nTruflation: U.S. CPI Core Inflation Index\nTruflation: U.S. CPI Goods Inflation https://t.co/5VSTN6GYgz",
+            "likes": 27,
+            "retweets": 4,
+            "posted_at": "2026-12-21T13:13:40.000Z"
+          },
+          {
+            "id": "2134968150148120628",
+            "url": "https://x.com/truflation/status/2134968150148120628",
+            "text": "1/ Services are back at 3%. That is not a reason to hike again.\n\nOur services CPI, Dec. 20: 3.00%.\nBLS services, November: 3.6%.\n\nGoods fell to 2.69% the same day. https://t.co/l9jY5lEsPK",
+            "likes": 84,
+            "retweets": 5,
+            "posted_at": "2026-12-21T11:04:07.000Z"
+          },
+          {
+            "id": "2134968156401856870",
+            "url": "https://x.com/truflation/status/2134968156401856870",
+            "text": "4/ The hot bill is food and energy, at 5.11%. Utilities are at 11.25%.\n\nKalshi prices a January hike at 85%. A hike does not cut the power bill. It raises the mortgage and the card.",
+            "likes": 11,
+            "retweets": 0,
+            "posted_at": "2026-12-21T11:04:08.000Z"
+          },
+          {
+            "id": "2134968157878284606",
+            "url": "https://x.com/truflation/status/2134968157878284606",
+            "text": "5/ Services at 3.00% is not November's 3.6%. Show me today's prices that justify the next hike.\n\nHouseholds can see the split every day. Price policy off that.\n\nGet the PCE number 24h before BEA: https://t.co/UIQ2FNSCDg",
+            "likes": 6,
+            "retweets": 0,
+            "posted_at": "2026-12-21T11:04:09.000Z"
+          },
+          {
+            "id": "2134648770885492959",
+            "url": "https://x.com/truflation/status/2134648770885492959",
+            "text": "🇺🇸 Truflation Daily US CPI is 2.92% YoY today, ⬇️ -0.05%.🇺🇸\n\nClaim FREE CREDITS NOW and explore more https://t.co/q9gmUZij7L https://t.co/IWVt29pGRM",
+            "likes": 79,
+            "retweets": 6,
+            "posted_at": "2026-12-20T13:55:01.000Z"
+          },
+          {
+            "id": "2134286634715926852",
+            "url": "https://x.com/truflation/status/2134286634715926852",
+            "text": "🇺🇸 Truflation Daily US CPI is 2.97% YoY today, ⬆️ +0.03%.🇺🇸\n\nClaim FREE CREDITS NOW and explore more https://t.co/q9gmUZij7L https://t.co/DeL92WCSB9",
+            "likes": 42,
+            "retweets": 1,
+            "posted_at": "2026-12-19T13:56:01.000Z"
+          },
+          {
+            "id": "2134027365516718345",
+            "url": "https://x.com/truflation/status/2134027365516718345",
+            "text": "🎁 Free mystery gifts. Every. Day.\n\nUS clothing &amp; footwear prices are up 4.7% YoY. Our holiday stockings are free.\n\nHead to your Truflation dashboard. Pull the holiday stocking.\n\nClaim your gift. Repeat tomorrow. \n\nWe'll keep tracking the economy for you. Happy Holidays. https://t.co/8jWZjSEsFb",
+            "likes": 6,
+            "retweets": 1,
+            "posted_at": "2026-12-18T20:45:46.000Z"
+          },
+          {
+            "id": "2133959096659583434",
+            "url": "https://x.com/truflation/status/2133959096659583434",
+            "text": "Agreed. Rates are the wrong tool for a power bill.\n\nUtilities: 11.25%. Gas is down 22% since Sept. 25.\n\nBuild capacity, and the bill comes down. That's a solvable problem.",
+            "likes": 43,
+            "retweets": 2,
+            "posted_at": "2026-12-18T16:14:30.000Z"
+          },
+          {
+            "id": "2133958915293667406",
+            "url": "https://x.com/truflation/status/2133958915293667406",
+            "text": "Thanks, Daniel.\n\nSame economy, very different bills. Utilities: 11.25%. Food at home: 0.47%.\n\nThe good news: we can see exactly where prices are rising, every day. That's the first step to fixing them.",
+            "likes": 20,
+            "retweets": 0,
+            "posted_at": "2026-12-18T16:13:47.000Z"
+          }
+        ],
+        "hero_tweet_id": "2135495609473736882"
+      },
+      "grok_brief": {
+        "one_line": "Truflation pushes real-time CPI/PCE data, joins FRED with 21 indexes, releases forecasts 24h ahead of BEA.",
+        "key_events": [
+          "Joins FRED with 21 indexes tracking 28M+ prices",
+          "Daily US CPI 2.92% YoY",
+          "PCE forecast live with 99.3% accuracy",
+          "Services CPI at 3.00% vs BLS 3.6%"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.8,
+        "theme_fit_score": 0.75,
+        "sentiment_score": 0.85,
+        "market_cap_usd": null,
+        "fdv_usd": null,
+        "fully_unlocked": null,
+        "top10_holder_pct": null,
+        "project_status": "active",
+        "red_flags": []
+      },
+      "upside_score": 64.9,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 24,
+        "themeFit": 21,
+        "unlock": 4.4,
+        "social": 8.5,
+        "holders": 3,
+        "marketCap": 4
+      },
+      "rank_today": 7
+    },
+    {
+      "slug": "realio-network",
+      "symbol": "RIO",
+      "name": "Realio Network",
+      "x_handle": "realio_network",
+      "themes": [
+        "rwa",
+        "tokenization",
+        "realestate"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 4700000,
+        "market_cap_source": "cmc",
+        "fdv_usd": 4700000,
+        "fully_unlocked": true,
+        "unlock_locked_pct": 0,
+        "unlock_light": "green",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": 45.5,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": 20,
+        "red_flags": [
+          "security incident on legacy platform",
+          "dead assets on Algorand/Stellar"
+        ]
+      },
+      "sentiment": {
+        "score": 0.4
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2128133593582981577",
+            "url": "https://x.com/realio_network/status/2128133593582981577",
+            "text": "UPDATE: We're working on an email verification option for users who no longer have their legacy Realio Platform passwords to connect their accounts to the Claims Dashboard.\n\nWe'll announce when it's available.\n\nStay alert for scammers. DO NOT click unsolicited links or share",
+            "likes": 186,
+            "retweets": 38,
+            "posted_at": "2026-12-02T14:26:02.000Z"
+          },
+          {
+            "id": "2127459603499642880",
+            "url": "https://x.com/realio_network/status/2127459603499642880",
+            "text": "Claims Dashboard update: we’re aware that some users aren’t receiving the 6-digit verification code, and some can’t access their legacy Realio Investment Platform password. Our team is working on both.\n\nA greyed-out Claim button is expected for now. We’ll share timing here as",
+            "likes": 169,
+            "retweets": 24,
+            "posted_at": "2026-11-30T17:47:50.000Z"
+          },
+          {
+            "id": "2122765544583503873",
+            "url": "https://x.com/realio_network/status/2122765544583503873",
+            "text": "https://t.co/6YnZop2kad",
+            "likes": 176,
+            "retweets": 23,
+            "posted_at": "2026-11-17T18:55:19.000Z"
+          },
+          {
+            "id": "2122753366275362880",
+            "url": "https://x.com/realio_network/status/2122753366275362880",
+            "text": "Did you know that @freehold_wallet is built by the team behind Realio, tokenizing real-world assets since 2018?\n\nEverything we learned from issuing on-chain is now in the Freehold Tokenization Studio, open to any issuer and free to start.\n\nhttps://t.co/eD05n3LAnV https://t.co/Xxc2FK2Opl",
+            "likes": 265,
+            "retweets": 67,
+            "posted_at": "2026-11-17T18:06:56.000Z"
+          },
+          {
+            "id": "2121324658754482659",
+            "url": "https://x.com/realio_network/status/2121324658754482659",
+            "text": "RT @freehold_wallet: 1/\n\nWe're getting ready to introduce collector cars to Freehold, starting with a Ferrari 488 Pista.\n\nThe idea is strai…",
+            "likes": 191,
+            "retweets": 65,
+            "posted_at": "2026-11-13T19:29:45.000Z"
+          },
+          {
+            "id": "2118425230268092833",
+            "url": "https://x.com/realio_network/status/2118425230268092833",
+            "text": "The legacy Realio Investment Platform (https://t.co/QChWIdiT91) is currently inaccessible.\n\nFor users affected by the August 25 security incident, important information regarding the claims process is available at:\n\nhttps://t.co/6CkboX7tmq\n\nWe are preparing to launch a Claims",
+            "likes": 230,
+            "retweets": 39,
+            "posted_at": "2026-11-05T19:28:27.000Z"
+          },
+          {
+            "id": "2116269420096221226",
+            "url": "https://x.com/realio_network/status/2116269420096221226",
+            "text": "RT @freehold_wallet: Bridges are now live in Freehold! We’re starting with $RIO and base:0xeca139be1214322752b4e427b1800fd3e8037bf8 bridges…",
+            "likes": 169,
+            "retweets": 52,
+            "posted_at": "2026-10-30T20:42:02.000Z"
+          },
+          {
+            "id": "2105679931162124539",
+            "url": "https://x.com/realio_network/status/2105679931162124539",
+            "text": "Please watch out for fake accounts, impersonators, and phishing attempts. Realio has only ONE official X account: @realio_network.\n\nPlease be especially cautious of accounts, websites, emails, or DMs that impersonate Realio or claim they can help recover your funds or process a",
+            "likes": 241,
+            "retweets": 50,
+            "posted_at": "2026-10-01T15:23:11.000Z"
+          },
+          {
+            "id": "2099521144609026332",
+            "url": "https://x.com/realio_network/status/2099521144609026332",
+            "text": "As part of our post-incident recovery efforts, MEXC’s $RIO reserves have been migrated from the Algorand network to Ethereum (ERC-20) on a 1:1 basis.\n\nThe corresponding ERC-20 $RIO can be verified on-chain via Etherscan: https://t.co/WhbxI3wXVD\n\nWe’ll continue to share updates",
+            "likes": 360,
+            "retweets": 68,
+            "posted_at": "2026-09-14T15:30:22.000Z"
+          },
+          {
+            "id": "2098913206919979440",
+            "url": "https://x.com/realio_network/status/2098913206919979440",
+            "text": "$RIO is currently being incorrectly flagged as a “malicious token” by security partners.\n\n$RIO is the official token of @realio_network, with our protocol audited by @Nethermind.\n\nWe’re requesting that this inaccurate warning be removed.\n\n@MetaMask @Uniswap @blockaid_ please https://t.co/HjvMxzjIUq",
+            "likes": 418,
+            "retweets": 54,
+            "posted_at": "2026-09-12T23:14:39.000Z"
+          },
+          {
+            "id": "2094535170619576426",
+            "url": "https://x.com/realio_network/status/2094535170619576426",
+            "text": "Important update regarding the August 25 security incident on https://t.co/QChWIdiljt:  As most of you already know, the “Realio Platform” (https://t.co/QChWIdiljt) was maliciously exploited by an individual or group of individuals who gained access to the private keys of user",
+            "likes": 376,
+            "retweets": 89,
+            "posted_at": "2026-08-31T21:17:53.000Z"
+          },
+          {
+            "id": "2093038534202445944",
+            "url": "https://x.com/realio_network/status/2093038534202445944",
+            "text": "IMPORTANT: The asset $RIO on Algorand (https://t.co/SP1HwzNI9v) and Stellar (https://t.co/T46KfDgXVv) is a dead asset.  DO NOT interact with this token, or funds will be lost. If you buy this asset on Stellar or Algorand, your funds will be lost.",
+            "likes": 234,
+            "retweets": 45,
+            "posted_at": "2026-08-27T18:10:47.000Z"
+          },
+          {
+            "id": "2093037974032150974",
+            "url": "https://x.com/realio_network/status/2093037974032150974",
+            "text": "RT @realio_network: IMPORTANT: The asset $RIO on Algorand (https://t.co/SP1HwzNI9v) and Stellar (https://t.co/T46KfDgXVv) is a dead asset.…",
+            "likes": 213,
+            "retweets": 38,
+            "posted_at": "2026-08-27T18:08:34.000Z"
+          },
+          {
+            "id": "2092315965891465233",
+            "url": "https://x.com/realio_network/status/2092315965891465233",
+            "text": "IMPORTANT: The asset $RIO on Algorand (https://t.co/SP1HwzNI9v) and Stellar (https://t.co/T46KfDgXVv) is a dead asset.  DO NOT interact with this token, or funds will be lost.",
+            "likes": 213,
+            "retweets": 38,
+            "posted_at": "2026-08-25T18:19:34.000Z"
+          },
+          {
+            "id": "2092288120918044688",
+            "url": "https://x.com/realio_network/status/2092288120918044688",
+            "text": "Last night, the https://t.co/Ioy6TAUbfx webapp fell victim to an attack.  Access to the platform has been halted, and no more funds are moving in or out of user wallets. This report, created by an independent community member, provides a detailed summary of the event:",
+            "likes": 402,
+            "retweets": 70,
+            "posted_at": "2026-08-25T16:28:55.000Z"
+          },
+          {
+            "id": "2069732875654582653",
+            "url": "https://x.com/realio_network/status/2069732875654582653",
+            "text": "Don’t forget to follow @freehold_wallet  for the latest updates on the project!\n\nWe’re growing fast, and you don’t want to miss what’s next. Join us:\n\n→ X: @freehold_wallet \n→ Telegram: https://t.co/vKGshKQFfq",
+            "likes": 274,
+            "retweets": 57,
+            "posted_at": "2026-06-24T10:42:25.000Z"
+          },
+          {
+            "id": "2069732364058525892",
+            "url": "https://x.com/realio_network/status/2069732364058525892",
+            "text": "GM to everyone who follows the Freehold X account and joined the Freehold Telegram chat.",
+            "likes": 254,
+            "retweets": 34,
+            "posted_at": "2026-06-24T10:40:24.000Z"
+          },
+          {
+            "id": "2049511599610777882",
+            "url": "https://x.com/realio_network/status/2049511599610777882",
+            "text": "Official launch: @freehold_wallet RWA Tokenization Studio, May 26. https://t.co/OqXUAMYuOa",
+            "likes": 638,
+            "retweets": 207,
+            "posted_at": "2026-04-29T15:30:18.000Z"
+          },
+          {
+            "id": "2036829563779477682",
+            "url": "https://x.com/realio_network/status/2036829563779477682",
+            "text": "New feature release on @freehold_wallet\nSwaps are LIVE on Freehold Mobile\nFreehold × @0xProject: swap support EVM tokens\nGasless • Trustless • On-chain\nSimple. Secure. Seamless. https://t.co/UR8oALI9ZB",
+            "likes": 485,
+            "retweets": 134,
+            "posted_at": "2026-03-25T15:36:25.000Z"
+          },
+          {
+            "id": "2036144043822882829",
+            "url": "https://x.com/realio_network/status/2036144043822882829",
+            "text": "Swaps hit Freehold Mobile this week.\nGasless, trustless, EVM tokens (incl. $RIO).\nFollow @freehold_wallet for the latest updates from the team.",
+            "likes": 425,
+            "retweets": 94,
+            "posted_at": "2026-03-23T18:12:24.000Z"
+          }
+        ],
+        "hero_tweet_id": "2128133593582981577"
+      },
+      "grok_brief": {
+        "one_line": "Realio recovering from Aug 25 hack with claims dashboard, ETH migration, dead-asset warnings; Freehold RWA studio & swaps live",
+        "key_events": [
+          "Aug 25 security incident on legacy platform, claims process & email verification in progress",
+          "$RIO migrated 1:1 from Algorand to Ethereum (MEXC reserves)",
+          "Algorand & Stellar $RIO declared dead assets",
+          "Freehold Tokenization Studio launched May 26; swaps & bridges live"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.45,
+        "theme_fit_score": 0.95,
+        "sentiment_score": 0.4,
+        "market_cap_usd": 4700000,
+        "fdv_usd": 4700000,
+        "fully_unlocked": true,
+        "top10_holder_pct": 45.5,
+        "project_status": "active",
+        "red_flags": [
+          "security incident on legacy platform",
+          "dead assets on Algorand/Stellar"
+        ]
+      },
+      "upside_score": 73.2,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 13.5,
+        "themeFit": 26.6,
+        "unlock": 22,
+        "social": 4,
+        "holders": 3.3,
+        "marketCap": 3.8
+      },
+      "rank_today": 2
+    },
+    {
+      "slug": "resolv",
+      "symbol": "RESOLV",
+      "name": "Resolv",
+      "x_handle": "ResolvLabs",
+      "themes": [
+        "stablecoin",
+        "yield",
+        "rwa"
+      ],
+      "metrics": {
+        "price_usd": 0.007926,
+        "market_cap_usd": 4100000,
+        "market_cap_source": "cmc",
+        "fdv_usd": 7920000,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 47.4,
+        "unlock_light": "red",
+        "forward_unlock_state": "elevated",
+        "top10_holder_pct": 83.4,
+        "vol_24h_usd": 16065108.45,
+        "vol_to_mcap_pct": 391.83
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": 6,
+        "red_flags": []
+      },
+      "sentiment": {
+        "score": 0.8
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2133236820700000502",
+            "url": "https://x.com/ResolvLabs/status/2133236820700000502",
+            "text": "Setting up a compliant fund to run onchain and offchain strategies with LPs has never been this easy.\n\nCheck the new product from @Vault_St",
+            "likes": 10,
+            "retweets": 0,
+            "posted_at": "2026-12-16T16:24:26.000Z"
+          },
+          {
+            "id": "2120951149800902794",
+            "url": "https://x.com/ResolvLabs/status/2120951149800902794",
+            "text": "RT @Vault_St: Vault Street is hiring a Sales Manager.\n\nWe're looking for someone who knows the onchain ecosystem and can build relationship…",
+            "likes": 8,
+            "retweets": 3,
+            "posted_at": "2026-11-12T18:45:34.000Z"
+          },
+          {
+            "id": "2088173141428187490",
+            "url": "https://x.com/ResolvLabs/status/2088173141428187490",
+            "text": "RT @centrifuge: Independent coverage of $JAAA from Vault Street: how the fund is structured, how NAV is calculated and published onchain, a…",
+            "likes": 75,
+            "retweets": 4,
+            "posted_at": "2026-08-14T07:57:27.000Z"
+          },
+          {
+            "id": "2087890248021811209",
+            "url": "https://x.com/ResolvLabs/status/2087890248021811209",
+            "text": "RT @Vault_St: New research is live: JAAA, the Janus Henderson Anemoy AAA CLO Fund, tokenized by @centrifuge.\n\nJAAA holds $687M in AAA-rated…",
+            "likes": 44,
+            "retweets": 10,
+            "posted_at": "2026-08-13T13:13:20.000Z"
+          },
+          {
+            "id": "2087122483526668567",
+            "url": "https://x.com/ResolvLabs/status/2087122483526668567",
+            "text": "primeUSD's APY has grown steadily since launch and is now at 7.63%.\n\nInvestment grade fixed income vault allocating across short-duration instruments including tokenized US Treasuries and AAA-rated structured credit funds. https://t.co/vOFT2BBKUh",
+            "likes": 15,
+            "retweets": 2,
+            "posted_at": "2026-08-11T10:22:31.000Z"
+          },
+          {
+            "id": "2086808662194983405",
+            "url": "https://x.com/ResolvLabs/status/2086808662194983405",
+            "text": "Instant redemptions for JTRSY are now live via Grove's Basin service contract at no cost to the holders, making it more compatible with DeFi integrations.\n\nCurrent liquidity is $1M; @centrifuge plans to scale it further as demand grows.\n\nFull research about JTRSY, updated\n→",
+            "likes": 13,
+            "retweets": 2,
+            "posted_at": "2026-08-10T13:35:30.000Z"
+          },
+          {
+            "id": "2085364863786709448",
+            "url": "https://x.com/ResolvLabs/status/2085364863786709448",
+            "text": "RT @Iv4n_Ko: At the upper range of the target APY for @Vault_St primeUSD with 6.86% - and expecting closer to 8% in the coming days.\n\nAnd y…",
+            "likes": 13,
+            "retweets": 1,
+            "posted_at": "2026-08-06T13:58:22.000Z"
+          },
+          {
+            "id": "2084730862310989877",
+            "url": "https://x.com/ResolvLabs/status/2084730862310989877",
+            "text": "RT @centrifuge: Tokenized funds are getting analyzed the way traditional funds are.\n\nLegal structure, NAV mechanics, redemption terms, writ…",
+            "likes": 39,
+            "retweets": 6,
+            "posted_at": "2026-08-04T19:59:04.000Z"
+          },
+          {
+            "id": "2082830335767891972",
+            "url": "https://x.com/ResolvLabs/status/2082830335767891972",
+            "text": "RT @Iv4n_Ko: Consistently getting to the target 5.50%-7.00% APY with @Vault_St primeUSD vault 👀 https://t.co/YqtMbm2ihO",
+            "likes": 8,
+            "retweets": 4,
+            "posted_at": "2026-07-30T14:07:03.000Z"
+          },
+          {
+            "id": "2081727841692242210",
+            "url": "https://x.com/ResolvLabs/status/2081727841692242210",
+            "text": "RT @ResolvCore: $RESOLV staking now operates through @Vault_St app, consolidating staking and Vault Street's products under a single interf…",
+            "likes": 32,
+            "retweets": 6,
+            "posted_at": "2026-07-27T13:06:08.000Z"
+          },
+          {
+            "id": "2089743296629449180",
+            "url": "https://x.com/ResolvLabs/status/2089743296629449180",
+            "text": "Vault Street is proud to support the launch of $USTB on Kamino.\n\nThis is the first RWA market originated by Vault Street, and our first crosschain deployment into the @Solana ecosystem.\n\nIt’s now live and available to primeUSD depositors.\n\nOnboard now to access primeUSD at 8% APY https://t.co/Z3RtFdqvUZ",
+            "likes": 33,
+            "retweets": 5,
+            "posted_at": "2026-08-18T15:56:42.000Z"
+          },
+          {
+            "id": "2089743309724135602",
+            "url": "https://x.com/ResolvLabs/status/2089743309724135602",
+            "text": "@kamino @SuperstateInc USTB is the Invesco Short Duration US Government Securities Fund, a tokenized private fund that invests in short-duration U.S. Treasury Bills. Each token represents a pro-rata interest in a professionally managed T-Bill portfolio, settled and transferable on public blockchains.",
+            "likes": 8,
+            "retweets": 1,
+            "posted_at": "2026-08-18T15:56:45.000Z"
+          },
+          {
+            "id": "2087554032755957860",
+            "url": "https://x.com/ResolvLabs/status/2087554032755957860",
+            "text": "New research is live: JAAA, the Janus Henderson Anemoy AAA CLO Fund, tokenized by @centrifuge.\n\nJAAA holds $687M in AAA-rated CLO tranches, the largest and longest-running tokenized AAA CLO fund, run by Janus Henderson team managing the $25B+ JAAA ETF, with custody at @jpmorgan. https://t.co/b8MqGtuMIo",
+            "likes": 44,
+            "retweets": 10,
+            "posted_at": "2026-08-12T14:57:20.000Z"
+          },
+          {
+            "id": "2087554044982424059",
+            "url": "https://x.com/ResolvLabs/status/2087554044982424059",
+            "text": "Inside the report: JAAA's legal structure, portfolio composition, NAV mechanics, redemption terms, and the technical stack behind it.\n\nHighlights:\n\n→ Reference product in tokenized AAA CLOs — largest and longest-running in the category, onchain since July 2025;\n→ $665M in gross",
+            "likes": 10,
+            "retweets": 0,
+            "posted_at": "2026-08-12T14:57:23.000Z"
+          },
+          {
+            "id": "2087554056730574997",
+            "url": "https://x.com/ResolvLabs/status/2087554056730574997",
+            "text": "JAAA is part of primeUSD's collateral at Vault Street, and the only tokenized AAA CLO live as collateral on Aave Horizon.\n\nFull report: https://t.co/vN2qQjAeDA",
+            "likes": 7,
+            "retweets": 0,
+            "posted_at": "2026-08-12T14:57:26.000Z"
+          },
+          {
+            "id": "2084292012132708674",
+            "url": "https://x.com/ResolvLabs/status/2084292012132708674",
+            "text": "New research is live: JTRSY, the Janus Henderson Anemoy Treasury Fund, tokenized by @Centrifuge.\n\nJTRSY holds ~$900M in short-duration U.S. Treasury Bills, yielding about 3.6% and rated AAAf by S&amp;P, with @JHIAdvisors managing the portfolio and @jpmorgan holding custody. https://t.co/J4WUPyTZ0F",
+            "likes": 43,
+            "retweets": 6,
+            "posted_at": "2026-08-03T14:55:14.000Z"
+          },
+          {
+            "id": "2084292024707232160",
+            "url": "https://x.com/ResolvLabs/status/2084292024707232160",
+            "text": "The report covers legal structure, portfolio composition, NAV mechanics, redemption terms, and the technical stack behind JTRSY.\n\nHighlights:\n\n→ Every T-bill individually attested on-chain via Chronicle's Proof of Asset, a level of verification still uncommon for RWAs;\n→ Widest",
+            "likes": 9,
+            "retweets": 0,
+            "posted_at": "2026-08-03T14:55:17.000Z"
+          },
+          {
+            "id": "2084292036472246388",
+            "url": "https://x.com/ResolvLabs/status/2084292036472246388",
+            "text": "JTRSY is already part of primeUSD collateral with daily NAV and USDC settlement.\n\nFull report:\nhttps://t.co/XBpylgD9f7",
+            "likes": 8,
+            "retweets": 0,
+            "posted_at": "2026-08-03T14:55:20.000Z"
+          }
+        ],
+        "hero_tweet_id": "2133236820700000502"
+      },
+      "grok_brief": {
+        "one_line": "Resolv staking via Vault Street; primeUSD yield focus with JAAA/JTRSY tokenized RWA research and integrations.",
+        "key_events": [
+          "primeUSD APY at 7.63%",
+          "JAAA holds $687M AAA CLO",
+          "JTRSY ~$900M T-bills at 3.6% yield",
+          "$RESOLV staking in Vault_St app",
+          "USTB launch on Kamino/Solana"
+        ],
+        "post_count_24h": 18,
+        "bullish_score": 0.75,
+        "theme_fit_score": 0.95,
+        "sentiment_score": 0.8,
+        "market_cap_usd": 4100000,
+        "fdv_usd": 7920000,
+        "fully_unlocked": false,
+        "top10_holder_pct": 83.4,
+        "project_status": "active",
+        "red_flags": []
+      },
+      "upside_score": 66.3,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 22.5,
+        "themeFit": 26.6,
+        "unlock": 4.4,
+        "social": 8,
+        "holders": 1,
+        "marketCap": 3.8
+      },
+      "rank_today": 6
+    },
+    {
+      "slug": "swarm-markets",
+      "symbol": "SMT",
+      "name": "Swarm Markets",
+      "x_handle": "swarmmarkets",
+      "themes": [
+        "rwa",
+        "tokenization",
+        "defi"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 379870.24,
+        "market_cap_source": "cmc",
+        "fdv_usd": 605498.44,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 37.3,
+        "unlock_light": "red",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": 61.3,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": false,
+        "status": "active",
+        "collapsed": false,
+        "stale": true,
+        "days_since_last_tweet": 239,
+        "red_flags": [
+          "24h volume $0",
+          "TVL only ~$19.5k"
+        ]
+      },
+      "sentiment": {
+        "score": 0.8
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2049066091503132709",
+            "url": "https://x.com/SwarmMarkets/status/2049066091503132709",
+            "text": "On Swarm, every RWA is 100% asset-backed with real-time verification. Securely held by institutional custodians, your tokens remain fully redeemable for the underlying assets at any time.\n\nExperience RWAs done right.\nhttps://t.co/sJ9y8Umtuk https://t.co/hjh6AGHIF1",
+            "likes": 64,
+            "retweets": 12,
+            "posted_at": "2026-04-28T10:00:00.000Z"
+          },
+          {
+            "id": "2049001840751017990",
+            "url": "https://x.com/SwarmMarkets/status/2049001840751017990",
+            "text": "RT @InveniamIO: Who’s building the infrastructure for AI accountability?  \n\nMeet the @NVNM_Chain team taking the stage at @CoinDesk @consen…",
+            "likes": 46,
+            "retweets": 8,
+            "posted_at": "2026-04-28T05:44:42.000Z"
+          },
+          {
+            "id": "2047646750438051908",
+            "url": "https://x.com/SwarmMarkets/status/2047646750438051908",
+            "text": "Not your keys. Not your assets.\n\nOn Swarm, you retain full control. You trade directly from your wallet, maintaining the transparency and sovereignty that DeFi was built for.\n\nExperience RWAs done right.\n🔗 https://t.co/sJ9y8Umtuk https://t.co/iTe3agJMkN",
+            "likes": 39,
+            "retweets": 5,
+            "posted_at": "2026-04-24T12:00:03.000Z"
+          },
+          {
+            "id": "2047254160782057883",
+            "url": "https://x.com/SwarmMarkets/status/2047254160782057883",
+            "text": "Quality and accessibility of RWAs matter.\n\nIf you value:\n✅ 100% asset-backed (Stocks, Bonds, Gold)\n✅ 24/7/365 trading\n✅ Full self-custody \n\nThen you already know where to trade.\n https://t.co/sJ9y8Un1jS https://t.co/gwLpFnnubr",
+            "likes": 45,
+            "retweets": 11,
+            "posted_at": "2026-04-23T10:00:02.000Z"
+          },
+          {
+            "id": "2046910135486804380",
+            "url": "https://x.com/SwarmMarkets/status/2046910135486804380",
+            "text": "RT @InveniamIO: Tokenization has moved past the \"why\" and \"how\"—the focus is now entirely on the speed and scale of institutional adoption.…",
+            "likes": 38,
+            "retweets": 5,
+            "posted_at": "2026-04-22T11:13:00.000Z"
+          },
+          {
+            "id": "2041516352846889357",
+            "url": "https://x.com/SwarmMarkets/status/2041516352846889357",
+            "text": "Majority of DeFi protocols avoid regulation.\nSwarm embraces it.\n\nThe next wave of capital won’t come from anon wallets- it comes from institutions that need compliance. https://t.co/LbEoEmIo55",
+            "likes": 55,
+            "retweets": 15,
+            "posted_at": "2026-04-07T14:00:02.000Z"
+          },
+          {
+            "id": "2039954260419301577",
+            "url": "https://x.com/SwarmMarkets/status/2039954260419301577",
+            "text": "The real structural shift tokenization enables is combining the efficiency of onchain logic with the sovereignty of the user.\n\nIf it isn’t user-owned, it’s just a faster version of the legacy system. Always opt for self-custody of your assets.",
+            "likes": 43,
+            "retweets": 10,
+            "posted_at": "2026-04-03T06:32:50.000Z"
+          },
+          {
+            "id": "2039946261558632874",
+            "url": "https://x.com/SwarmMarkets/status/2039946261558632874",
+            "text": "RT @InveniamIO: How do you know your AI is reasoning on verifiable information? \n\nIn capital markets, where AI agents are beginning to exec…",
+            "likes": 31,
+            "retweets": 6,
+            "posted_at": "2026-04-03T06:01:03.000Z"
+          },
+          {
+            "id": "2039644005034496283",
+            "url": "https://x.com/SwarmMarkets/status/2039644005034496283",
+            "text": "Not all RWAs are equal. \n\nSome are synthetic exposure. Some are 1:1 backed by real assets. \n\nThat difference matters.",
+            "likes": 50,
+            "retweets": 10,
+            "posted_at": "2026-04-02T10:00:00.000Z"
+          },
+          {
+            "id": "2039571638899945894",
+            "url": "https://x.com/SwarmMarkets/status/2039571638899945894",
+            "text": "RT @InveniamIO: 1/ According to @moodysratings' 2026 Outlook, private credit is expected to exceed $2 trillion in global AUM — yet it still…",
+            "likes": 31,
+            "retweets": 8,
+            "posted_at": "2026-04-02T05:12:26.000Z"
+          },
+          {
+            "id": "2038863725327790489",
+            "url": "https://x.com/SwarmMarkets/status/2038863725327790489",
+            "text": "Tokenized markets shouldn’t live on a single chain.\n\nSwarm connects across @ethereum, @0xPolygon, @hedera, @base, @BNBCHAIN, @HyperliquidX &amp; @Plasma - giving users seamless multi-chain access to RWAs.",
+            "likes": 49,
+            "retweets": 11,
+            "posted_at": "2026-03-31T06:19:27.000Z"
+          },
+          {
+            "id": "2038641350246109451",
+            "url": "https://x.com/SwarmMarkets/status/2038641350246109451",
+            "text": "RT @RWAFoundation_: https://t.co/SlfppaXRJC",
+            "likes": 36,
+            "retweets": 8,
+            "posted_at": "2026-03-30T15:35:48.000Z"
+          },
+          {
+            "id": "2038587043291476072",
+            "url": "https://x.com/SwarmMarkets/status/2038587043291476072",
+            "text": "24/7/365.\n\nNo closing bells. No market hours. No borders.\n\nOnchain markets never sleep. https://t.co/husC5VCxFt",
+            "likes": 51,
+            "retweets": 10,
+            "posted_at": "2026-03-30T12:00:00.000Z"
+          },
+          {
+            "id": "2037571737697587391",
+            "url": "https://x.com/SwarmMarkets/status/2037571737697587391",
+            "text": "Agentic asset management requires two things: trusted data and programmable execution. \n\nThis is what the Swarm + @InveniamIO stack delivers.",
+            "likes": 35,
+            "retweets": 9,
+            "posted_at": "2026-03-27T16:45:33.000Z"
+          },
+          {
+            "id": "2037569629711700464",
+            "url": "https://x.com/SwarmMarkets/status/2037569629711700464",
+            "text": "RT @InveniamIO: The @Inveniam team is heading to Cannes next week 🇫🇷 \n\nETHcc • Real World Asset Summit • Vault Summit \n\nWe're looking forwa…",
+            "likes": 37,
+            "retweets": 5,
+            "posted_at": "2026-03-27T16:37:10.000Z"
+          },
+          {
+            "id": "2034949902447394831",
+            "url": "https://x.com/SwarmMarkets/status/2034949902447394831",
+            "text": "RT @InveniamIO: 1/ Institutional Bitcoin finance is here. With the launch of Hashi on @SuiNetwork, a new market is being activated.\n\nAt the…",
+            "likes": 38,
+            "retweets": 18,
+            "posted_at": "2026-03-20T11:07:18.000Z"
+          },
+          {
+            "id": "2033581930285760723",
+            "url": "https://x.com/SwarmMarkets/status/2033581930285760723",
+            "text": "📰 Tokenization headlines\n\n1. Tokenized commodities on XRPL surpass $1B\n\nTokenized commodities on the XRP Ledger have grown to $1.14B in value, now accounting for more than 50% of the RWA market on that network. \n\n➡️ Why it matters: Commodities, especially energy and metals, are",
+            "likes": 56,
+            "retweets": 10,
+            "posted_at": "2026-03-16T16:31:28.000Z"
+          },
+          {
+            "id": "2033581933037343016",
+            "url": "https://x.com/SwarmMarkets/status/2033581933037343016",
+            "text": "2. Banks in the US won’t face extra capital charges for tokenized securities \n\nU.S. regulators indicated banks won’t be penalized with additional capital requirements for holding tokenized securities. \n\n➡️ Why it matters: This removes a major institutional barrier and could",
+            "likes": 25,
+            "retweets": 3,
+            "posted_at": "2026-03-16T16:31:29.000Z"
+          },
+          {
+            "id": "2033581936464072769",
+            "url": "https://x.com/SwarmMarkets/status/2033581936464072769",
+            "text": "3. Tokenized equities market crosses $1B milestone\n\nTokenized stocks have surpassed $1B in total value, signaling early growth in on-chain equity markets. \n\n➡️ Why it matters: Still small relative to global equities, but growth is accelerating as regulated exchanges explore https://t.co/JW3eECW7A3",
+            "likes": 24,
+            "retweets": 3,
+            "posted_at": "2026-03-16T16:31:30.000Z"
+          },
+          {
+            "id": "2032490988833268093",
+            "url": "https://x.com/SwarmMarkets/status/2032490988833268093",
+            "text": "Tokenization is more than just about putting assets on-chain.\n\nIt’s about making them:\n\n▪ tradable\n▪ programmable\n▪ usable as collateral\n▪ compliant across jurisdictions\n\nThat’s the infrastructure Swarm is building.\n#RWAs #DeFi #Tokenization https://t.co/nbu8O93BVK",
+            "likes": 70,
+            "retweets": 16,
+            "posted_at": "2026-03-13T16:16:28.000Z"
+          }
+        ],
+        "hero_tweet_id": "2049066091503132709"
+      },
+      "grok_brief": {
+        "one_line": "Swarm Markets pushes 100% backed RWAs, self-custody, multi-chain access and regulatory compliance for tokenization/DeFi.",
+        "key_events": [
+          "100% asset-backed RWAs with real-time verification and institutional custody",
+          "Multi-chain RWA access on Ethereum, Polygon, Hedera, Base, BNB, Hyperliquid, Plasma",
+          "Emphasizes self-custody, 24/7 trading, and regulatory embrace for institutions",
+          "Tokenized commodities on XRPL >$1.14B; tokenized equities >$1B",
+          "Partnership signals with InveniamIO on AI accountability and verifiable data"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.65,
+        "theme_fit_score": 0.95,
+        "sentiment_score": 0.8,
+        "market_cap_usd": 379870.24,
+        "fdv_usd": 605498.44,
+        "fully_unlocked": false,
+        "top10_holder_pct": 61.3,
+        "project_status": "active",
+        "red_flags": [
+          "24h volume $0",
+          "TVL only ~$19.5k"
+        ]
+      },
+      "upside_score": 12,
+      "eligible": true,
+      "active": false,
+      "score_breakdown": {
+        "newsworthy": 19.5,
+        "themeFit": 26.6,
+        "unlock": 4.4,
+        "social": 8,
+        "holders": 2.3,
+        "marketCap": 4
+      },
+      "rank_today": 9
+    },
+    {
+      "slug": "dusk-network",
+      "symbol": "DUSK",
+      "name": "Dusk",
+      "x_handle": "DuskFoundation",
+      "themes": [
+        "rwa",
+        "tokenization",
+        "compliance"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 34618854,
+        "market_cap_source": "coingecko",
+        "fdv_usd": null,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 0,
+        "unlock_light": "green",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": null,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": true,
+        "status": "active",
+        "collapsed": false,
+        "stale": false,
+        "days_since_last_tweet": 0,
+        "red_flags": []
+      },
+      "sentiment": {
+        "score": 0.85
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2135426915326636223",
+            "url": "https://x.com/DuskFoundation/status/2135426915326636223",
+            "text": "RT @DuskFoundation: A chain is only as post-quantum as its weakest layer.\n\nOur PQAI roadmap, planned for H1 2027, covers:\n→ User accounts\n→…",
+            "likes": 48,
+            "retweets": 12,
+            "posted_at": "2026-12-22T17:27:05.000Z"
+          },
+          {
+            "id": "2134979161508974978",
+            "url": "https://x.com/DuskFoundation/status/2134979161508974978",
+            "text": "RT @TheDuskIntern: 💰 Introducing Payday, now in public beta!\n\nExplore historical $DUSK staking rewards, interactive charts, provisioner ran…",
+            "likes": 42,
+            "retweets": 6,
+            "posted_at": "2026-12-21T11:47:52.000Z"
+          },
+          {
+            "id": "2134661869021388927",
+            "url": "https://x.com/DuskFoundation/status/2134661869021388927",
+            "text": "RT @HeinDauven: Almost nobody burns $100M breaking a curve when there's potentially a fatal bug in the code, signer or wallet sitting right…",
+            "likes": 49,
+            "retweets": 9,
+            "posted_at": "2026-12-20T14:47:04.000Z"
+          },
+          {
+            "id": "2133547764990845380",
+            "url": "https://x.com/DuskFoundation/status/2133547764990845380",
+            "text": "Onchain assets can outlast the cryptography protecting them.\n\nWe’re building crypto agility into Dusk’s new accounts so you can switch to a new signature scheme and keep the same account.\n\nRead a snippet of our Dusk’s post-quantum, post-AI (PQAI) roadmap ↓",
+            "likes": 66,
+            "retweets": 15,
+            "posted_at": "2026-12-17T13:00:01.000Z"
+          },
+          {
+            "id": "2133542578582905020",
+            "url": "https://x.com/DuskFoundation/status/2133542578582905020",
+            "text": "RT @HeinDauven: Follow-up to my post from earlier this week, this time on incentives.\n\nBefore anyone burns a fortune trying to break a curv…",
+            "likes": 41,
+            "retweets": 12,
+            "posted_at": "2026-12-17T12:39:24.000Z"
+          },
+          {
+            "id": "2133158041142911119",
+            "url": "https://x.com/DuskFoundation/status/2133158041142911119",
+            "text": "https://t.co/fWGdpevY8v",
+            "likes": 74,
+            "retweets": 14,
+            "posted_at": "2026-12-16T11:11:23.000Z"
+          },
+          {
+            "id": "2132904401224532037",
+            "url": "https://x.com/DuskFoundation/status/2132904401224532037",
+            "text": "RT @HeinDauven: With AI speeding up cryptanalysis, you're going to hear the word \"broken\" a lot more.\n\nIn this article I explain what that…",
+            "likes": 44,
+            "retweets": 11,
+            "posted_at": "2026-12-15T18:23:31.000Z"
+          },
+          {
+            "id": "2135359701088883040",
+            "url": "https://x.com/DuskFoundation/status/2135359701088883040",
+            "text": "A chain is only as post-quantum as its weakest layer.\n\nOur PQAI roadmap, planned for H1 2027, covers:\n→ User accounts\n→ Consensus\n→ ZK privacy\n→ Infrastructure \n→ Data layer\n\nOur CTO @HeinDauven on our post-quantum X Space. https://t.co/gXWlrv6hmp",
+            "likes": 48,
+            "retweets": 12,
+            "posted_at": "2026-12-22T13:00:00.000Z"
+          },
+          {
+            "id": "2135359701504180319",
+            "url": "https://x.com/DuskFoundation/status/2135359701504180319",
+            "text": "Listen to the full X Space ↓\n https://t.co/AEiRzoQAcZ",
+            "likes": 7,
+            "retweets": 2,
+            "posted_at": "2026-12-22T13:00:00.000Z"
+          },
+          {
+            "id": "2135359701814481352",
+            "url": "https://x.com/DuskFoundation/status/2135359701814481352",
+            "text": "End of official thread.\n\nAny replies below are not part of this thread. Verify any link against the official @DuskFoundation account before interacting. https://t.co/5xKoKrG9zv",
+            "likes": 3,
+            "retweets": 0,
+            "posted_at": "2026-12-22T13:00:00.000Z"
+          },
+          {
+            "id": "2134997317400854586",
+            "url": "https://x.com/DuskFoundation/status/2134997317400854586",
+            "text": "Have you staked your DUSK yet?\n\nIt takes 3 simple steps:\n1. Choose native staking if you run a node, or liquid staking via @sozu_dusk\n2. Enter your dusk-network:native amount\n3. Review and confirm\n\nWatch the demo ↓ https://t.co/fXdUQaoHeZ",
+            "likes": 55,
+            "retweets": 9,
+            "posted_at": "2026-12-21T13:00:01.000Z"
+          },
+          {
+            "id": "2134997318105448682",
+            "url": "https://x.com/DuskFoundation/status/2134997318105448682",
+            "text": "Stake in Dusk Web Wallet v2:\nhttps://t.co/UYgjhROuD8",
+            "likes": 13,
+            "retweets": 4,
+            "posted_at": "2026-12-21T13:00:01.000Z"
+          },
+          {
+            "id": "2134997318436819203",
+            "url": "https://x.com/DuskFoundation/status/2134997318436819203",
+            "text": "End of official thread.\n\nAny replies below are not part of this thread. Verify any link against the official @DuskFoundation account before interacting.",
+            "likes": 6,
+            "retweets": 0,
+            "posted_at": "2026-12-21T13:00:01.000Z"
+          },
+          {
+            "id": "2134246721966199271",
+            "url": "https://x.com/DuskFoundation/status/2134246721966199271",
+            "text": "One year ago, @sozu_dusk launched liquid staking on Dusk mainnet using Hyperstaking, Dusk's native stake abstraction.\n\nToday:\n→ 44M+ DUSK staked\n→ 12 active provisioners\n→ Built into Dusk Wallet and Web Wallet v2\n\nThanks for building on Dusk. Happy first birthday, Sozu! https://t.co/swLiHBakUQ",
+            "likes": 94,
+            "retweets": 12,
+            "posted_at": "2026-12-19T11:17:25.000Z"
+          },
+          {
+            "id": "2134246724881314204",
+            "url": "https://x.com/DuskFoundation/status/2134246724881314204",
+            "text": "Stake through Sozu right from Dusk Web Wallet ↓\nhttps://t.co/UYgjhROuD8",
+            "likes": 13,
+            "retweets": 0,
+            "posted_at": "2026-12-19T11:17:26.000Z"
+          },
+          {
+            "id": "2134246727561695616",
+            "url": "https://x.com/DuskFoundation/status/2134246727561695616",
+            "text": "End of official thread.\n\nAny replies below are not part of this thread. Verify any link against the official @DuskFoundation account before interacting. https://t.co/LorVxR7xvC",
+            "likes": 2,
+            "retweets": 0,
+            "posted_at": "2026-12-19T11:17:26.000Z"
+          },
+          {
+            "id": "2133910156983390456",
+            "url": "https://x.com/DuskFoundation/status/2133910156983390456",
+            "text": "The ECB is checking how ready banks are to change cryptography.\n\nSupervisory Board Vice-Chair Frank Elderson said on 9 December that “we simply cannot afford to spend a decade or longer adapting our systems every time a new threat to cryptography emerges.”\n\nHow Dusk prepares ↓ https://t.co/5xIhCXn1XP",
+            "likes": 69,
+            "retweets": 17,
+            "posted_at": "2026-12-18T13:00:02.000Z"
+          },
+          {
+            "id": "2133910157423788081",
+            "url": "https://x.com/DuskFoundation/status/2133910157423788081",
+            "text": "Read Frank Elderson's full speech ↓\nhttps://t.co/fHD5IBgdOA",
+            "likes": 12,
+            "retweets": 1,
+            "posted_at": "2026-12-18T13:00:02.000Z"
+          },
+          {
+            "id": "2133910157763440846",
+            "url": "https://x.com/DuskFoundation/status/2133910157763440846",
+            "text": "End of official thread.\n\nAny replies below are not part of this thread. Verify any link against the official @DuskFoundation account before interacting. https://t.co/kwjdsJDzO3",
+            "likes": 11,
+            "retweets": 0,
+            "posted_at": "2026-12-18T13:00:02.000Z"
+          },
+          {
+            "id": "2132807907184169298",
+            "url": "https://x.com/DuskFoundation/status/2132807907184169298",
+            "text": "Post-quantum cryptography has to survive AI too.\n\nIf AI breaks lattice math, hash-based signatures don't fall with it. Dusk has built and tested one, XMSS, for its new account system.\n\nOur Head of Product @Neotamandua on our post-quantum X Space ↓ https://t.co/73zIM6qnNR",
+            "likes": 63,
+            "retweets": 14,
+            "posted_at": "2026-12-15T12:00:05.000Z"
+          }
+        ],
+        "hero_tweet_id": "2135359701088883040"
+      },
+      "grok_brief": {
+        "one_line": "Dusk pushes post-quantum crypto roadmap (H1 2027) and staking growth with 44M+ DUSK staked via Sozu.",
+        "key_events": [
+          "PQAI roadmap for accounts/consensus/ZK/infra planned H1 2027",
+          "Sozu liquid staking hits 1yr: 44M+ DUSK staked, 12 provisioners",
+          "Payday staking rewards beta live",
+          "Focus on crypto-agility & XMSS hash-based signatures vs AI threats"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.75,
+        "theme_fit_score": 0.6,
+        "sentiment_score": 0.85,
+        "market_cap_usd": null,
+        "fdv_usd": null,
+        "fully_unlocked": null,
+        "top10_holder_pct": null,
+        "project_status": "active",
+        "red_flags": []
+      },
+      "upside_score": 75.4,
+      "eligible": true,
+      "active": true,
+      "score_breakdown": {
+        "newsworthy": 22.5,
+        "themeFit": 16.8,
+        "unlock": 22,
+        "social": 8.5,
+        "holders": 3,
+        "marketCap": 2.6
+      },
+      "rank_today": 1
+    },
+    {
+      "slug": "chintai",
+      "symbol": "CHEX",
+      "name": "Chintai",
+      "x_handle": "ChintaiNexus",
+      "themes": [
+        "rwa",
+        "tokenization",
+        "ai",
+        "agentic"
+      ],
+      "metrics": {
+        "price_usd": null,
+        "market_cap_usd": 7324900,
+        "market_cap_source": "coingecko",
+        "fdv_usd": null,
+        "fully_unlocked": false,
+        "unlock_locked_pct": 0,
+        "unlock_light": "green",
+        "forward_unlock_state": "unknown",
+        "top10_holder_pct": null,
+        "vol_24h_usd": null,
+        "vol_to_mcap_pct": null
+      },
+      "liveness": {
+        "active": false,
+        "status": "active",
+        "collapsed": false,
+        "stale": true,
+        "days_since_last_tweet": 153,
+        "red_flags": []
+      },
+      "sentiment": {
+        "score": 0.9
+      },
+      "social": {
+        "tweets": [
+          {
+            "id": "2079963627369414766",
+            "url": "https://x.com/ChintaiNexus/status/2079963627369414766",
+            "text": "https://t.co/kpTHzM9BJd",
+            "likes": 36,
+            "retweets": 5,
+            "posted_at": "2026-07-22T16:15:47.000Z"
+          },
+          {
+            "id": "2079957510740480161",
+            "url": "https://x.com/ChintaiNexus/status/2079957510740480161",
+            "text": "https://t.co/7V9AgEh6Ec",
+            "likes": 25,
+            "retweets": 2,
+            "posted_at": "2026-07-22T15:51:28.000Z"
+          },
+          {
+            "id": "2075233716469654008",
+            "url": "https://x.com/ChintaiNexus/status/2075233716469654008",
+            "text": "Join our CEO @GunnisonCap for another Chintai and $CHEX community AMA\n\n📅 7/22/2026 12PM ET. \nhttps://t.co/XJSZN07yGS",
+            "likes": 73,
+            "retweets": 21,
+            "posted_at": "2026-07-09T15:00:48.000Z"
+          },
+          {
+            "id": "2054952044302041249",
+            "url": "https://x.com/ChintaiNexus/status/2054952044302041249",
+            "text": "https://t.co/woIbOzG3f1",
+            "likes": 38,
+            "retweets": 9,
+            "posted_at": "2026-05-14T15:48:41.000Z"
+          },
+          {
+            "id": "2052039822290591906",
+            "url": "https://x.com/ChintaiNexus/status/2052039822290591906",
+            "text": "Join our CEO @GunnisonCap for the next Chintai $CHEX community AMA. \n\nhttps://t.co/oluNhpPsRi",
+            "likes": 102,
+            "retweets": 31,
+            "posted_at": "2026-05-06T14:56:33.000Z"
+          },
+          {
+            "id": "2048056984067260604",
+            "url": "https://x.com/ChintaiNexus/status/2048056984067260604",
+            "text": "Our distribution pipeline is filling up fast. Yield bearing RWAs are finally seeing institutional and accredited buyers lining up. The global BD model for tokenized assets is here.",
+            "likes": 141,
+            "retweets": 44,
+            "posted_at": "2026-04-25T15:10:10.000Z"
+          },
+          {
+            "id": "2047727922018967841",
+            "url": "https://x.com/ChintaiNexus/status/2047727922018967841",
+            "text": "Together with @ValereumPLC we're cracking the code for profound distribution of RWA's. The next phase is here.",
+            "likes": 119,
+            "retweets": 40,
+            "posted_at": "2026-04-24T17:22:36.000Z"
+          },
+          {
+            "id": "2044443146658992367",
+            "url": "https://x.com/ChintaiNexus/status/2044443146658992367",
+            "text": "https://t.co/3EOcIWveNg",
+            "likes": 40,
+            "retweets": 5,
+            "posted_at": "2026-04-15T15:50:04.000Z"
+          },
+          {
+            "id": "2039375096335278128",
+            "url": "https://x.com/ChintaiNexus/status/2039375096335278128",
+            "text": "Join us for the next AMA with CEO @GunnisonCap \nApril 15th 12pm ET. \n\nhttps://t.co/lMgrt3sKC7",
+            "likes": 99,
+            "retweets": 31,
+            "posted_at": "2026-04-01T16:11:27.000Z"
+          },
+          {
+            "id": "2031769239229514200",
+            "url": "https://x.com/ChintaiNexus/status/2031769239229514200",
+            "text": "https://t.co/ejOv4efWhj",
+            "likes": 32,
+            "retweets": 10,
+            "posted_at": "2026-03-11T16:28:29.000Z"
+          },
+          {
+            "id": "2031757971445747775",
+            "url": "https://x.com/ChintaiNexus/status/2031757971445747775",
+            "text": "https://t.co/mVe2EPKJfh",
+            "likes": 24,
+            "retweets": 4,
+            "posted_at": "2026-03-11T15:43:43.000Z"
+          },
+          {
+            "id": "2029235591821328644",
+            "url": "https://x.com/ChintaiNexus/status/2029235591821328644",
+            "text": "Join our CEO @GunnisonCap for the next community update on:\n\n⏰ Wednesday 3/11 12pm EST.   \n\n👇🏻https://t.co/9TAduPOw61",
+            "likes": 78,
+            "retweets": 24,
+            "posted_at": "2026-03-04T16:40:41.000Z"
+          },
+          {
+            "id": "2019091075516756457",
+            "url": "https://x.com/ChintaiNexus/status/2019091075516756457",
+            "text": "https://t.co/QX6waYzZWV",
+            "likes": 67,
+            "retweets": 19,
+            "posted_at": "2026-02-04T16:49:59.000Z"
+          },
+          {
+            "id": "2016563500584157326",
+            "url": "https://x.com/ChintaiNexus/status/2016563500584157326",
+            "text": "Join our CEO @GunnisonCap for a community update on \n\n⏰ Wednesday 2/4 12pm EST. \n\n⛓👇🏻\nhttps://t.co/QX6waYzZWV",
+            "likes": 136,
+            "retweets": 49,
+            "posted_at": "2026-01-28T17:26:19.000Z"
+          },
+          {
+            "id": "2011130427273019625",
+            "url": "https://x.com/ChintaiNexus/status/2011130427273019625",
+            "text": "RT @ChintaiNetwork: Chintai-MAJV $28bn tokenisation tests new development finance model https://t.co/aBTuM3oNeD via @asiatimesonline",
+            "likes": 178,
+            "retweets": 51,
+            "posted_at": "2026-01-13T17:37:13.000Z"
+          },
+          {
+            "id": "2009281310754308322",
+            "url": "https://x.com/ChintaiNexus/status/2009281310754308322",
+            "text": "Without touching property rights, $28B in real-world development rights were tokenized, unlocking global access, fractional ownership, and liquidity at a speed traditional finance could never match.\n\nhttps://t.co/c8VQdNx5GF via @asiatimesonline",
+            "likes": 195,
+            "retweets": 67,
+            "posted_at": "2026-01-08T15:09:29.000Z"
+          },
+          {
+            "id": "2008752125401329831",
+            "url": "https://x.com/ChintaiNexus/status/2008752125401329831",
+            "text": "RT @GunnisonCap: We’re going to just deliver in 2026 and let the results speak for themselves.  This partnership is very exciting news for…",
+            "likes": 275,
+            "retweets": 88,
+            "posted_at": "2026-01-07T04:06:42.000Z"
+          },
+          {
+            "id": "2008734537787064554",
+            "url": "https://x.com/ChintaiNexus/status/2008734537787064554",
+            "text": "RT @ChintaiNetwork: Chintai and Maluku Archipelago Joint Venture (MAJV) to tokenise real-world assets tied to the venture's 60-year nature-…",
+            "likes": 301,
+            "retweets": 112,
+            "posted_at": "2026-01-07T02:56:48.000Z"
+          },
+          {
+            "id": "2031093816598339736",
+            "url": "https://x.com/ChintaiNexus/status/2031093816598339736",
+            "text": "https://t.co/dDJqPBqkrI",
+            "likes": 96,
+            "retweets": 22,
+            "posted_at": "2026-03-09T19:44:36.000Z"
+          },
+          {
+            "id": "2031094093300826580",
+            "url": "https://x.com/ChintaiNexus/status/2031094093300826580",
+            "text": "David will be discussing in further detail on our upcoming AMA. https://t.co/EOKdsMwOz8",
+            "likes": 43,
+            "retweets": 6,
+            "posted_at": "2026-03-09T19:45:42.000Z"
+          }
+        ],
+        "hero_tweet_id": "2079963627369414766"
+      },
+      "grok_brief": {
+        "one_line": "Chintai pushing RWA tokenization via MAJV $28B deal, Valereum partnership, yield pipeline growth and frequent CEO AMAs",
+        "key_events": [
+          "MAJV partnership tokenizing $28B development rights",
+          "Valereum collab for RWA distribution",
+          "Multiple CEO AMAs scheduled",
+          "Institutional buyers lining up for yield RWAs"
+        ],
+        "post_count_24h": 20,
+        "bullish_score": 0.85,
+        "theme_fit_score": 0.9,
+        "sentiment_score": 0.9,
+        "market_cap_usd": null,
+        "fdv_usd": null,
+        "fully_unlocked": null,
+        "top10_holder_pct": null,
+        "project_status": "active",
+        "red_flags": []
+      },
+      "upside_score": 12,
+      "eligible": true,
+      "active": false,
+      "score_breakdown": {
+        "newsworthy": 25.5,
+        "themeFit": 25.2,
+        "unlock": 22,
+        "social": 9,
+        "holders": 3,
+        "marketCap": 3.7
+      },
+      "rank_today": 10
+    }
+  ],
+  "data_gaps": []
+}
